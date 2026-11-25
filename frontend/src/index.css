@@ -62,3 +62,12 @@ td.num, th.num { text-align: right; }
 
 .error { background: #fee2e2; color: #991b1b; padding: 12px; border-radius: 8px; margin-bottom: 16px; }
 .empty { color: #6b7280; padding: 12px 0; }
+
+.card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+.card-header h2 { margin: 0; }
+
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 20px; }
+.big { font-size: 22px; font-weight: 600; margin-top: 4px; }
+.muted { color: #6b7280; font-size: 13px; }
+.up { color: #dc2626; }
+.down { color: #16a34a; }

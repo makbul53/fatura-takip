@@ -1,5 +1,7 @@
 import { useEffect, useState, type FormEvent } from 'react'
 
+import Summary from './Summary'
+
 type Bill = {
   id: number
   category: string
@@ -105,6 +107,7 @@ function App() {
       <h1>Fatura Takip</h1>
 
       {error && <div className="error">{error}</div>}
+            <Summary refreshKey={bills} />
 
       <form className="card" onSubmit={handleSubmit}>
         <h2>Yeni fatura</h2>
