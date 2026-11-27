@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import Insights from './Insights'
 
 type CategorySummary = {
   category: string
@@ -160,8 +161,10 @@ function Summary({ refreshKey }: { refreshKey: unknown }) {
                   </tr>
                 ))}
               </tbody>
-            </table>
+                        </table>
           )}
+
+          {summary.categories.length > 0 && <Insights key={month} month={month} />}
         </>
       )}
     </div>
